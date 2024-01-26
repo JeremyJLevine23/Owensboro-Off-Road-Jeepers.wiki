@@ -38,6 +38,28 @@
 - <https://obkyjeepsandjamzexpo.com/schedule-of-events/>
 
 
+## 01/25/2024 Meeting:
+
+### Updates Given to Nikki
+
+- Jeremy gave an update on what we have been doing the past week--
+   - delegating roles
+   - looking at potential tools for development
+   - found a software that has templates to start the app
+
+### Updates From Nikki
+
+- We should now all have access to the Google Drive 
+- Nikki has been in contact with another person who works on the event, Jennie, and has a list of every activity for the entire event that she will email us
+- Nikki's husband has working on mapping out the event so we can use it for the app
+- The vendor and food truck map / list won't be finalized until later, so we may have to create a temporary template that Nikki can update with the information closer to the event and for future events
+- Nikki is still looking into the non-profit license pricing for uploading the app to Apple iOS app store once the app is done
+
+### Things Discussed After Meeting
+
+- "codecanyon.net" has several Flutter templates Jeremy has been looking at for an event management application
+   - we may be able to find one we all like then update it to meet our needs 
+- FlutterFlow also has a "Marketplace" within their website where we can find application templates
 
 
 
