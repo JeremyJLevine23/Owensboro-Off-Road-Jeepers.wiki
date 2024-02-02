@@ -61,7 +61,31 @@
    - we may be able to find one we all like then update it to meet our needs 
 - FlutterFlow also has a "Marketplace" within their website where we can find application templates
 
+## 02/01/2024 Meeting: 
 
+### Updates Given to Nikki
+
+- Jeremy showed Nikki our first drawn-out mockup and explained our ideas behind it
+- We told Nikki we will be working on the map portion this next week since it will be one of the main focal points of the application
+- Based on the fact that their will also be food trucks at the event, we may also split up the vendor page so there is an individual food and vendor page within the application
+
+### Updates/Requests From Nikki
+
+- Hungry Hungry Jeepers will include all the food trucks at the event, which will all be located together in the same area
+- The types of vendors at the event will vary; toys, jeep parts, clothes, etc.
+- She would like there to be an area within the user's profile in the app that can include the user's Jeep information/Jeep name/what they have done to their Jeep, potentially in the bio section
+- As a group, we agreed that the best notification type for our app may be a push notification through the app to the user's phones
+- She confirmed that an application is free to upload on iOS for non-profit organizations
+- She would appreciate any help on this project post-graduation if anyone is interested (good for resume)
+
+### Discussed After Meeting
+
+- Begin creating DFD for documentation draft submission on Sunday; Nicholas to start this, but team collaboration will be included where needed
+- Logan to take charge and complete a wireframe of the app's UI for Sunday's submission that is due
+- We will not meet in person next Tuesday, but will have both a coach and client meeting on Thursday
+- Everyone to sign the Team Charter draft Claire typed out
+- Continue to look at Flutter and FlutterFlow so everyone is familiar with how each works
+- Everyone to look at the documentation draft before it is submitted on Sunday
 
 
 
