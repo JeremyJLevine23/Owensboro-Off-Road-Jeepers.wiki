@@ -87,6 +87,31 @@
 - Continue to look at Flutter and FlutterFlow so everyone is familiar with how each works
 - Everyone to look at the documentation draft before it is submitted on Sunday
 
+## 02/08/2024 Meeting:
+
+### Notes from Jennie
+
+- Jennie is the coordinator for the events--she deals with documentation and scheduling
+- Jennie is to send us a full list of the food trucks, as this list is now locked in
+- Vendors for the event will be accepted onto the list up until the beginning of May
+- Jennie has an approved route of the city for the convoy that she will work on adding street names to before sending to us
+   - She also asked if we were going to have an interactive map for the convoy on the application
+- Jennie will give us the list of the 3 musical acts that will perform during the closing party at the event; still being finalized as of now
+   - Will include their names, time slots, FB link, etc.
+
+### General Discussion w/ Nikki and Jennie
+
+- A map of the obstacle course is wanted for the application once the mapping team finishes their map
+- Discussed the idea of adding a wait counter for the obstacle course to the app, since it is far away from the main event and people will have to wait in line to join
+- It was asked if there was a way to add a notification to tell people when the first Jeep has entered the convoy and obstacle course, or when the last one has left the convoy and obstacle course
+   - Discussed how this may need to be formatted as a push notification that Nikki can control like the other notifications we will include
+   - Later decided that this data may just be needed for the organization to have next year instead of being included as a notification
+- Nikki says Apple development/registration for non-profits is almost done on her side
+- Finalized list of sponsors will not be done until May
+- We updated Nikki that we do not think an interactive map will be a good idea right now because of the crowdedness of the vendors at the event center
+
+
+
 
 
 
