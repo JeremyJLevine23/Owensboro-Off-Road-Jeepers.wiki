@@ -110,6 +110,28 @@
 - Finalized list of sponsors will not be done until May
 - We updated Nikki that we do not think an interactive map will be a good idea right now because of the crowdedness of the vendors at the event center
 
+## 02/22/2024 Meeting:
+
+### Notes with Nikki
+
+- Obstacle course mapping will be done as spring starts
+- Let Nikki know of any extra data we may need for ERD and interface design
+- List of things we still need, for reference:
+   - vendor list
+   - food truck list (should be done)
+   - musical acts info
+   - map of obstacle course
+   - list of vendors who are already finalized
+
+
+### Coach Meeting
+
+- Now at the halfway point of the semester
+- Coach J recommends that we grab an export of the UI in FlutterFlow then start integrating with/plugging data into the database 
+   - want to get as much real data into the interface as we can to make sure it works properly so far
+   - can also use what is already in FlutterFlow for others to use and work/start on the code needed to hook up the back-end to the front-end
+- potentially need to get an alternate path/route ready for Firebase in case our Flutter integration does not work as planned
+
 
 
 
