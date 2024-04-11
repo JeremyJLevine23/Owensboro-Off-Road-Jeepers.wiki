@@ -150,7 +150,7 @@
 
 - Jeremy gave Nikki an update of where we are and when our app should be done
 - Asked Nikki for basic descriptions of each event, and what each food truck wants included on the application
-- Use <https://obkyjeepsandjamzexpo.com/elementor-342/> for food truck info
+- Use <https://obkyjeepsandjamzexpo.com/elementor-342/> for food truck/vendor info
 
 
 
