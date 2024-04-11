@@ -132,6 +132,25 @@
    - can also use what is already in FlutterFlow for others to use and work/start on the code needed to hook up the back-end to the front-end
 - potentially need to get an alternate path/route ready for Firebase in case our Flutter integration does not work as planned
 
+## 02/29/24 Meeting:
+
+### Updates for Nikki
+
+- Logan showed Nikki the UI we currently have
+   - Nikki thinks the UI looks really good already; says it looks user friendly
+- Ticket Tailor--can it be compatible with the app?
+   - Not necessary, can be done manually but could be something additional to help during event
+- Nikki says that the most reviews we can add will be good--does not need to only be for food trucks
+- There are no capacity limits in any area of the event
+- Need to talk to Nikki about taking out social aspect and replace with ticketing since she said users will need help with QR codes
+
+## 04/04/2024 Meeting:
+
+### Updates for Nikki
+
+- Jeremy gave Nikki an update of where we are and when our app should be done
+- Asked Nikki for basic descriptions of each event, and what each food truck wants included on the application
+- Use <https://obkyjeepsandjamzexpo.com/elementor-342/> for food truck info
 
 
 
